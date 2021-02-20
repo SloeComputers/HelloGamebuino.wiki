@@ -1,4 +1,4 @@
-# Welcome to the HelloGamebuino wiki!
+# HelloGamebuino wiki
 
 ## Useful links
 
