@@ -2,5 +2,5 @@
 
 ## Useful links
 
-* http://legacy.gamebuino.com/wiki/index.php?title=Games
+* [Gamebuino classic Wiki](http://legacy.gamebuino.com/wiki/index.php?title=Games)
 
